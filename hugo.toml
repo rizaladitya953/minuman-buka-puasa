@@ -1,0 +1,8 @@
+baseURL="https://minuman-buka-puasa.netlify.app/"
+title="Minuman Buka Puasa — Menu Sahur & Buka Puasa Ramadan"
+languageCode="id-id"
+[params]
+description="Minuman segar buka puasa: es timun, jus kurma, infused water, dan teh rempah."
+accent="#0369a1"
+[markup.goldmark.renderer]
+unsafe=true
